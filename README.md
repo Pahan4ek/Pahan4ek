@@ -39,4 +39,5 @@ One control panel for a team that runs many X accounts. Each account has its own
 `Electron` `Playwright` `Node.js` `LLM APIs`
 
 ---
-Also: ClusterPulse (finds coordinated wallet clusters around Solana launches in real time, Python + ML), an n8n AI newsroom, and launch tooling for Solana and Robinhood Chain.
+---
+Also: [ClusterPulse](https://github.com/Pahan4ek/clusterpulse) (finds coordinated wallet clusters around Solana launches in real time, Python + ML), an [n8n AI newsroom](https://github.com/Pahan4ek/ai-newsroom-automation), and launch tooling for Solana and Robinhood Chain.
