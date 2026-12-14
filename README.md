@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Pavlo Borysovskyi
 
 Automation developer: Python, TypeScript, browser automation, LLM pipelines and on-chain tools. Remote, Ukraine.
@@ -22,12 +20,12 @@ Every token launches on the same fixed terms. The creator sets only a name, tick
 
 `Solidity` `Foundry` `Uniswap v4` `Next.js` `wagmi/viem` `Ponder` `Postgres` `Docker` `GCP`
 
-### Launch Radar — risk scoring for new Solana pools
+### Launch Radar — risk scoring for new long-tail pools
 [radar.dyor.guru](https://radar.dyor.guru) · live · built solo
 
-A hackathon project: built for Colosseum and now entered in the CoinGecko hackathon. It watches new long-tail token launches on Solana and gives each one a 0–100 score for how coordinated it looks. The score is based on the first buyers' share, same-block buys, early dumping and repeat snipers. When there is little data, the score is scaled down. The table shows pool, age, liquidity, buyers and trades, the reasons behind each score, and the price change over 6 hours.
+Built for the CoinGecko Long Tail hackathon. It watches new long-tail token pools and gives each one a 0–100 score for how coordinated the launch looks: the first buyers' share, same-block buys, early dumping and repeat snipers. When there is little data, the score is scaled down. A scanner runs every 20 minutes, the dashboard shows each pool with the reasons behind its score, and risky pools trigger a Telegram alert.
 
-`Solana` `Helius API` `Solami` `CoinGecko API` `GCP`
+`Python` `CoinGecko API` `Telegram Bot API` `Caddy` `GCP`
 
 ### FleX — multi-account orchestration for X
 Desktop app · preparing for release as a subscription product
@@ -41,4 +39,4 @@ One control panel for a team that runs many X accounts. Each account has its own
 `Electron` `Playwright` `Node.js` `LLM APIs`
 
 ---
-Also: ClusterPulse (real-time Solana launch scoring, Python + ML), an n8n AI newsroom, and launch tooling for Solana and Robinhood Chain.
+Also: ClusterPulse (finds coordinated wallet clusters around Solana launches in real time, Python + ML), an n8n AI newsroom, and launch tooling for Solana and Robinhood Chain.
